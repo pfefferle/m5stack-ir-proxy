@@ -1,0 +1,6 @@
+# ESPHome
+/.esphome/
+/secrets.yaml
+
+# Claude Code
+/.claude/
