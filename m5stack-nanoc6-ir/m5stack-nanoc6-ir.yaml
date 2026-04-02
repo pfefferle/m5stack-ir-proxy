@@ -1,0 +1,17 @@
+substitutions:
+  ir_tx_pin: GPIO3   # Built-in IR LED
+  ir_rx_pin: GPIO2   # External IR receiver on Grove port
+
+packages:
+  common: !include ../common.yaml
+
+esphome:
+  name: m5stack-nanoc6-ir
+  friendly_name: M5Stack NanoC6 IR Proxy
+  name_add_mac_suffix: true
+
+esp32:
+  board: esp32-c6-devkitm-1
+  flash_size: 4MB
+  framework:
+    type: esp-idf

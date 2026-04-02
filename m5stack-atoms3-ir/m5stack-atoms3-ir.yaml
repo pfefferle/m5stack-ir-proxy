@@ -1,0 +1,16 @@
+substitutions:
+  ir_tx_pin: GPIO4   # Built-in IR LED
+  ir_rx_pin: GPIO2   # External IR receiver on Grove port
+
+packages:
+  common: !include ../common.yaml
+
+esphome:
+  name: m5stack-atoms3-ir
+  friendly_name: M5Stack AtomS3 IR Proxy
+  name_add_mac_suffix: true
+
+esp32:
+  board: m5stack-atoms3
+  framework:
+    type: esp-idf
